@@ -1,0 +1,12 @@
+{
+  "subdomain": "fennelcircuit",
+  "domain": "thedev.me",
+  "email_or_discord": "1179229492@qq.com",
+  "github_username": "tom2126-512515125fa",
+  "description": "Personal email forwarding to my own inbox via Forward Email; no website.",
+  "records": {
+    "MX": ["mx1.forwardemail.net", "mx2.forwardemail.net"],
+    "TXT": ["forward-email=1179229492@qq.com", "v=spf1 a include:spf.forwardemail.net -all"]
+  },
+  "proxied": false
+}
